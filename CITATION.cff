@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "QEDReset: data and figure code for Parametric Release and Fast Reset of Multiphoton Quantum States in Circuit QED"
+type: software
+version: 1.0.0
+date-released: 2026-12-16
+repository-code: "https://github.com/nelyasi/QEDReset"
+authors:
+  - family-names: Corona
+    given-names: Cristiano
+    affiliation: Chalmers University of Technology
+  - family-names: Dejeborn Holmes
+    given-names: Josefin
+    affiliation: Chalmers University of Technology
+  - family-names: Elyasi
+    given-names: Seyed Navid
+    affiliation: Chalmers University of Technology

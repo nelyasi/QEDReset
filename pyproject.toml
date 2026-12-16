@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qedreset"
+description = "Data, models and figures for parametric reset of a SNAIL mode in circuit QED"
+readme = "README.md"
+requires-python = ">=3.10"
+dynamic = ["version"]
+authors = [
+    { name = "Cristiano Corona" },
+    { name = "Josefin Dejeborn Holmes" },
+    { name = "Seyed Navid Elyasi" },
+]
+dependencies = ["matplotlib>=3.8", "numpy>=1.26", "qutip>=5.0"]
+
+[project.optional-dependencies]
+archive = ["h5py>=3.10", "scipy>=1.11"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+qedreset = "qedreset.__main__:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "qedreset.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E702"]
