@@ -1,0 +1,3 @@
+pump,offset_mhz,slope_mhz_per_dac_squared,slope_error_mhz_per_dac_squared,automatic_fit
+cavity,0.12043621423083,-69.288707457133,0.30839282051647,converged
+resonator,,,,failed

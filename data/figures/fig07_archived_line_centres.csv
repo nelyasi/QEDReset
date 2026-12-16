@@ -1,0 +1,17 @@
+pump,dac_amplitude,peak_detuning_mhz
+cavity,0.1,
+cavity,0.22857142857143,-3.5188401161799
+cavity,0.35714285714286,-8.6847059389448
+cavity,0.48571428571429,-16.239450830791
+cavity,0.61428571428571,
+cavity,0.74285714285714,
+cavity,0.87142857142857,
+cavity,1,
+resonator,0.07,
+resonator,0.16,
+resonator,0.25,
+resonator,0.34,-1.2661256314016
+resonator,0.43,
+resonator,0.52,-2.8700948080565
+resonator,0.61,
+resonator,0.7,
