@@ -30,7 +30,17 @@ Select a figure to open the vector PDF.
 | [![Pump calibration](figures/qed_fig07_pump_calibration.png)](figures/qed_fig07_pump_calibration.pdf)<br>**Figure 7.** Pump photons calibrated from the qubit Stark shift | [![Heating map](figures/qed_fig08_heating_map.png)](figures/qed_fig08_heating_map.pdf)<br>**Figure 8.** Modeled pump heating and the sweep settings |
 | [![Evacuation](figures/qed_fig09_evacuation.png)](figures/qed_fig09_evacuation.pdf)<br>**Figure 9.** Measured evacuation of the SNAIL mode | [![Mean photon number](figures/qed_fig10_mean_photon_evacuation.png)](figures/qed_fig10_mean_photon_evacuation.pdf)<br>**Figure 10.** Mean photon number and the ideal model |
 
-[Figure 3](figures/qed_fig03_device.png) (device and setup) and [Figure 11](figures/qed_fig11_bath_cooling.pdf) (cooling in the ideal model) are illustrations and are stored as finished files.
+[Figure 3](figures/qed_fig03_device.png) shows the device and setup and is stored as a finished file.
+
+## Chip animations
+
+[![Animation of the evacuation sequence on the chip](docs/assets/evacuation.gif)](blender/animations/evacuation.mp4)
+
+The evacuation sequence: prepare the SNAIL mode, switch on both pumps, then read out through the qubit. The [`blender/`](blender/README.md) folder has this and three other animations in full quality, together with the 3D chip model.
+
+[![Cooling in the ideal model](figures/qed_fig11_bath_cooling.png)](figures/qed_fig11_bath_cooling.pdf)
+
+**Figure 11.** Cooling in the ideal model without pump heating, rendered from the same chip model
 
 ## Quick start
 
@@ -61,6 +71,7 @@ steady_state(PLUTO, PLUTO_G_KHZ, thermal=0.029)        # 0.025 photons
 | --- | --- |
 | [`data/figures/`](data/figures/README.md) | Measured and reconstructed tables, with provenance and checksums |
 | [`figures/`](figures) | Figures as used in the report |
+| [`blender/`](blender/README.md) | Chip model, Figure 11 scene and animations |
 | [`src/qedreset/`](src/qedreset) | Ideal model, figure code and shared plotting style |
 | [`docs/style.md`](docs/style.md) | Plotting style guide |
 | [`docs/timeline.md`](docs/timeline.md) | Project plan |
